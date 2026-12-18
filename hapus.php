@@ -1,0 +1,17 @@
+<?php
+include 'koneksi.php';
+
+if (isset($_GET['id'])){
+    $id = $_GET['id'];
+
+    $query = mysqli_query($koneksi, "DELETE FROM `tamu` WHERE id=$id");
+
+    if($query){
+        echo "<script>
+                alert('Berhasil Hapus data');
+                window.location.href = 'index.php';
+            </script>";
+    }else{
+        echo "<script>alert('Data gagal dihapus')</script>";
+    }
+}
