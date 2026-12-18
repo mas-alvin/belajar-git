@@ -33,7 +33,6 @@ while($baris = mysqli_fetch_assoc($query)){
                 + Tambah Data Mahasiswa
             </a>
         </div>
-        <span></span>
         <div class="card-body">
             <div class="table-responsive">
                 <table class="table table-bordered table-hover align-middle mb-0">
