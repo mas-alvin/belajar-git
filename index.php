@@ -30,9 +30,10 @@ while($baris = mysqli_fetch_assoc($query)){
         <div class="card-header bg-white d-flex justify-content-between align-items-center py-3">
             <h4 class="mb-0">Daftar Data</h4>
             <a href="tambah.php" class="btn btn-primary">
-                + Tambah Data
+                + Tambah Data Mahasiswa
             </a>
         </div>
+        <span></span>
         <div class="card-body">
             <div class="table-responsive">
                 <table class="table table-bordered table-hover align-middle mb-0">
